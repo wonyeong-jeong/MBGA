@@ -1,5 +1,5 @@
 // 오프라인용 앱 껍데기 캐시. 기록 데이터(Supabase)는 캐시하지 않습니다.
-const C = 'gymlog-v1';
+const C = 'gymlog-v2';
 const SHELL = ['./', './index.html', './config.js', './manifest.webmanifest', './icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
